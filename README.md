@@ -78,6 +78,7 @@ O projeto exige a execução sequencial de 5 etapas rigorosas para validação d
 4. **Desenvolvimento do Testbench:** Criar um ambiente de simulação rigoroso (`testbench`) para injetar estímulos (*clock*, chamadas, requisições) e validar as formas de onda de saída do controlador.  
 5. **Análise e Relatório:** Comentar o comportamento transiente e de regime estacionário do elevador com base nos resultados obtidos no *testbench*, justificando cada transição de estado.  
 
+---
 ## 6. Integrantes do Grupo
 - Ricardo Cardoso
 - João Gabriel
@@ -85,3 +86,25 @@ O projeto exige a execução sequencial de 5 etapas rigorosas para validação d
 - Jansen Do Nascimento
 ---
 
+## 7. Estrutura do Projeto:
+projeto_elevador/
+├── .gitignore
+├── README.md
+├── Makefile
+├── docs/
+│   ├── roteiro_exame_elevador.pdf
+│   ├── diagrama_estados.drawio
+│   └── relatorio_equipe.pdf
+├── rtl/
+│   ├── elevator_pkg.sv
+│   ├── elevator_fsm.sv
+│   ├── floor_counter.sv
+│   ├── display_decoder.sv
+│   └── elevator_top.sv
+├── tb/
+│   ├── tb_elevator_top.sv
+│   └── tb_elevator_fsm.sv
+├── sim/
+│   └── wave.do
+└── scripts/
+    └── compile.tcl
